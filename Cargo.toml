@@ -1,0 +1,11 @@
+[package]
+name = "crpt-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+
+[[bin]]
+name = "crpt_engine"
+path = "src/bin/main.rs"
